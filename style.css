@@ -7,7 +7,6 @@
   --border: rgba(31, 30, 46, 0.11);
   --accent: #d96443;
   --accent-hover: #c25233;
-  --accent-soft: rgba(217, 100, 67, 0.12);
   --shadow: 0 12px 32px rgba(37, 36, 58, 0.06);
 }
 
@@ -21,7 +20,6 @@
     --border: rgba(250, 244, 236, 0.12);
     --accent: #ef8364;
     --accent-hover: #f5977c;
-    --accent-soft: rgba(239, 131, 100, 0.16);
     --shadow: 0 16px 36px rgba(0, 0, 0, 0.25);
   }
 }
@@ -156,17 +154,6 @@ main {
 .project-badge {
   width: 76px;
   height: 76px;
-  border-radius: 18px;
-  background: var(--accent-soft);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.project-badge svg {
-  width: 44px;
-  height: 44px;
 }
 
 .project-header {
@@ -311,11 +298,5 @@ main {
   .project-badge {
     width: 60px;
     height: 60px;
-    border-radius: 14px;
-  }
-
-  .project-badge svg {
-    width: 34px;
-    height: 34px;
   }
 }
